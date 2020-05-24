@@ -1,5 +1,2 @@
-### Code
-```markdown
-Code|
-```
+### Code ```markdown Code| ```
 
